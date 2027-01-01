@@ -6,9 +6,19 @@
 
 A free, fan-made mod for [DCS World](https://www.digitalcombatsimulator.com): 536 feet of airship with twelve crew stations, controls you can click, bombs, seven machine guns, and a crew that answers your orders. You can command her from the order board, or take the wheel yourself.
 
-**[Download the newest version](../../releases)** (one zip, about 400 MB)
+**[Download the newest version](../../releases/latest)** (one zip, about 470 MB)
 
-Version 0.12.0 is a test version, tried with DCS 2.9.34.31370. It needs no other module.
+Version 0.13.4 is a test version, tried with DCS 2.9.34.31370. It needs no other module.
+
+## New in this version
+
+- **Guns and bomb sight that are easy to use.** One click takes a machine gun, and the mouse moves gun and view together. One click bends you down to the bomb sight, with its wires and its circle already in line. Both work with a head tracker running.
+- **Damage you can see.** Rips in the hull, torn gas cells along the walkway, wrecked cars, splintered propellers, cracked windows and dead instruments after a crash.
+- **New boards for the bomb aimer**, readable at a glance.
+- **New sounds** for the engines and the machine guns.
+- **German signs and dials** if you like, under Options, Special, Zeppelin P class.
+
+Coming later: fire and smoke you can see from outside, a bigger explosion, a nose that crumples in a crash, and calmer Zeppelins flown by the computer.
 
 ## Installing
 
@@ -57,21 +67,23 @@ Press `/` at any place on board to see what you can do there. Nothing happens fa
 | **The walkway inside the hull**, with the bombs over their doors. | **The gun platform** on top of the hull. |
 | ![The rear engine car](docs/rear-car.jpg) | ![The control car at night](docs/night.jpg) |
 | **Three Maybach engines** in the rear car. They can be hit and catch fire, and you can put the fire out. | **At night**, with the electric lamps on. |
+| ![The view at the bomb sight](docs/bomb-sight.jpg) | ![The control car after a hard landing](docs/after-a-crash.jpg) |
+| **The bomb sight.** Your view is held over it, and the boards stay within reach. | **After a hard landing.** Cars are stove in, propellers splinter, windows crack. |
 
-The pictures show the mod's own model, rendered outside DCS.
+The pictures show the mod's own model, rendered outside DCS. The land in the bomb sight is drawn.
 
 ## The handbook
 
 ![Pages of the handbook](docs/handbook.jpg)
 
-The zip holds a handbook of 52 pages in the style of a service book of 1915: numbered plates of every station, three folding drawings, chapters on flying, bombs, guns and fire, and every key.
+The zip holds a handbook of 54 pages in the style of a service book of 1915: numbered plates of every station, three folding drawings, chapters on flying, bombs, guns and fire, and every key.
 
 ## Known limits
 
 - She starts in the air only. There is no ground crew yet.
-- With a head tracker (TrackIR, opentrack), close it before you use the bomb sight or aim a machine gun.
 - The wireless, the chart table and the spare steering stand are only there to look at.
-- Damage, crashes and landings are new. A hard knock on the control car shows no damage yet.
+- Fire hardly shows from outside yet, and her nose does not crumple in a crash.
+- Zeppelins flown by the computer sway and dance when they have to circle. Give them waypoints far apart and 40 knots, and no orbit.
 - Nobody has tried her in VR or in multiplayer yet. In multiplayer, everybody would need this same version.
 
 ## If something goes wrong
@@ -89,7 +101,10 @@ The hull, tail, cars, bow windows, propellers and gun platform are measured on d
 - Lettering: the Hershey fonts by A. V. Hershey, U.S. National Bureau of Standards
 - Coastlines on the chart: [Natural Earth](https://www.naturalearthdata.com) (public domain)
 - Photographs behind wood, metal, cloth, leather and paper: [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), both CC0
-- Type in the handbook: Old Standard, UnifrakturMaguntia, UnifrakturCook, Special Elite, La Belle Aurore
+- Engine sound: made from scratch for this mod, modeled on the 1914 Benz aircraft engine in [this video by Jay Leno's Garage](https://www.youtube.com/watch?v=sqN0P0iqids). No recording from the video is in the mod, and Jay Leno's Garage has no connection with it.
+- Type in the handbook: Old Standard, UnifrakturMaguntia, UnifrakturCook, Special Elite, La Belle Aurore, Libertinus Serif
+
+All sources, and the license terms of the small library parts in the flight model, stand in THIRD-PARTY NOTICES.txt in the download.
 
 ## License
 
