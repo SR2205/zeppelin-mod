@@ -8,17 +8,25 @@ A free, fan-made mod for [DCS World](https://www.digitalcombatsimulator.com): 53
 
 **[Download the newest version](../../releases/latest)** (one zip, about 470 MB)
 
-Version 0.13.4 is a test version, tried with DCS 2.9.34.31370. It needs no other module.
+Version 0.18.4 is a test version, tried with DCS 2.9.34.31370. It needs no other module.
 
 ## New in this version
 
-- **Guns and bomb sight that are easy to use.** One click takes a machine gun, and the mouse moves gun and view together. One click bends you down to the bomb sight, with its wires and its circle already in line. Both work with a head tracker running.
-- **Damage you can see.** Rips in the hull, torn gas cells along the walkway, wrecked cars, splintered propellers, cracked windows and dead instruments after a crash.
-- **New boards for the bomb aimer**, readable at a glance.
-- **New sounds** for the engines and the machine guns.
-- **German signs and dials** if you like, under Options, Special, Zeppelin P class.
+- **Four missions in the download.** A calm first flight on the free Caucasus map, a radio exercise, and the two night raids below. The last three need the Normandy 2.0 map.
+- **Find your way by radio.** Tune the receiver to the stations at home, take their bearings with a stopwatch, as in 1915, and lay them on the chart table with two threads. Where they cross, there you are. One click sits you down at either table. Or ask home with the Morse key.
+- **Damage control inside the hull.** Walk along the gas cells, patch the holes, shut the taps of petrol tanks that leak, and spray out glowing cloth before the gas catches.
+- **A chart table that works**, with charts of 1915 for the Normandy and the Caucasus map, and a blank grid for every other map. Click a flag, lay the thread, click again.
+- **A night raid found by radio**, for the Normandy map: find out where you are, bomb a depot on the coast, and get away over the sea.
+- **A night raid on Paris for several players**, for the Normandy 2.0 map: five Zeppelins under a full moon, and every airfield around the city open for the defenders. The fire bombs burn where they fall.
+- **The trim board.** Let the elevator man keep her in balance with gas and water, or do it yourself. He writes the sum on his sheet.
+- **An enemy of her own time.** A British 3-inch anti-aircraft gun and a searchlight, as ground units for your own missions. In our night missions their crews hear your engines, turn the light on you and fire.
+- **Fire you can see from outside**, with a trail of smoke, and engines that burn.
+- **A better bomb sight**, moved forward so that you can watch your bombs hit, and a bubble level in a glass tube.
+- **Calmer flight**, for you and for Zeppelins flown by the computer, and petrol gauges that work.
+- **Clearer sounds** for bullet hits and engine backfires, and **new pictures** for the menu and the loading screen.
+- **The mouse cursor is on from the start**, and so are the lamps when a mission begins in the dark.
 
-Coming later: fire and smoke you can see from outside, a bigger explosion, a nose that crumples in a crash, and calmer Zeppelins flown by the computer.
+Coming later: searchlights that sweep the sky, and a ground crew.
 
 ## Installing
 
@@ -69,6 +77,8 @@ Press `/` at any place on board to see what you can do there. Nothing happens fa
 | **Three Maybach engines** in the rear car. They can be hit and catch fire, and you can put the fire out. | **At night**, with the electric lamps on. |
 | ![The view at the bomb sight](docs/bomb-sight.jpg) | ![The control car after a hard landing](docs/after-a-crash.jpg) |
 | **The bomb sight.** Your view is held over it, and the boards stay within reach. | **After a hard landing.** Cars are stove in, propellers splinter, windows crack. |
+| ![The chart table](docs/chart-table.jpg) | ![The wireless](docs/wireless.jpg) |
+| **The chart table.** Two threads on the bearings of two stations, and a brass ring where you are. | **The wireless.** Tune it, listen, and time the dots. |
 
 The pictures show the mod's own model, rendered outside DCS. The land in the bomb sight is drawn.
 
@@ -76,14 +86,18 @@ The pictures show the mod's own model, rendered outside DCS. The land in the bom
 
 ![Pages of the handbook](docs/handbook.jpg)
 
-The zip holds a handbook of 54 pages in the style of a service book of 1915: numbered plates of every station, three folding drawings, chapters on flying, bombs, guns and fire, and every key.
+The zip holds a handbook of 62 pages in the style of a service book of 1915: numbered plates of every station, three folding drawings, chapters on flying, bombs, guns, fire and finding your way, and every key.
 
 ## Known limits
 
 - She starts in the air only. There is no ground crew yet.
-- The wireless, the chart table and the spare steering stand are only there to look at.
-- Fire hardly shows from outside yet, and her nose does not crumple in a crash.
-- Zeppelins flown by the computer sway and dance when they have to circle. Give them waypoints far apart and 40 knots, and no orbit.
+- The spare steering stand in the rear car is only there to look at.
+- The 3-inch gun and the searchlight are new and have had few test flights. How dangerous they are is not settled.
+- At night the anti-aircraft guns and searchlights hardly find you by themselves. Our night missions have a script that lets their crews hear your engines and fires part of the rounds. In missions of your own they need daylight.
+- Once, after changing from the outside view (F2) back to the cockpit (F1), the ship was not visible. If it happens to you, please tell us at which station you were.
+- The chart table has real charts for the Normandy and the Caucasus map only.
+- Her nose does not crumple in a crash.
+- Zeppelins flown by the computer have become calmer, but give them waypoints far apart and 40 knots, and no orbit.
 - Nobody has tried her in VR or in multiplayer yet. In multiplayer, everybody would need this same version.
 
 ## If something goes wrong
@@ -94,7 +108,7 @@ The zip holds a handbook of 54 pages in the style of a service book of 1915: num
 
 ## What is real and what is a guess
 
-The hull, tail, cars, bow windows, propellers and gun platform are measured on drawings and photographs of 1915. The engines follow a real Maybach of the same type, and the machine guns are the MG 08. The bomb sight, wireless set, bomb racks, signs and many small fittings are guesses made with care. How much damage she takes is chosen for play.
+The hull, tail, cars, bow windows, propellers and gun platform are measured on drawings and photographs of 1915. The engines follow a real Maybach of the same type, and the machine guns are the MG 08. The bomb sight, wireless set, chart table, trim board, bomb racks, signs and many small fittings are guesses made with care. How much damage she takes is chosen for play.
 
 ## Credits
 
